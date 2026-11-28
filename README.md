@@ -79,3 +79,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/adityasinhaa01/leetcode-daily/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
+
+<!-- COMMITDSA_START -->
+# DSA Portfolio
+
+Welcome to my DSA solutions portfolio! This repository contains my solved problems on LeetCode and GeeksforGeeks, synchronized automatically using [CommitDSA](https://github.com/aprshubh/CommitDSA).
+
+## Statistics
+
+| Platform | Total Solved | Easy | Medium | Hard |
+| --- | --- | --- | --- | --- |
+| LeetCode | 0 | 0 | 0 | 0 |
+| GeeksforGeeks | 1 | 0 | 1 | 0 |
+| **Total** | **1** | **0** | **1** | **0** |
+
+## Solved Problems
+
+| # | Problem | Platform | Difficulty | Language | Code |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [Allocate Minimum Pages](https://practice.geeksforgeeks.org/problems/allocate-minimum-number-of-pages0937/1) | GeeksforGeeks | Medium | C_CPP | [Code](./GFG/Medium/0_AllocateMinimumPages.cpp) |
+<!-- COMMITDSA_END -->
