@@ -5,33 +5,21 @@ public:
         //empty matrix wala edge case
         if (matrix.empty() || matrix[0].empty()) return false;
 
-        int low = 0, high = matrix.size() - 1;
-        int row = -1;
+        int m = matrix.size();
+        int n = matrix[0].size();
+
+        int low = 0; int high = m*n - 1;
 
         while(low <= high){
             int mid = low + (high - low)/2;
-            if(matrix[mid][0] < target){
-                row = mid;
+
+            int row = mid/n; int col = mid%n;
+            int val = matrix[row][col];
+
+            if(val < target){
                 low = mid+1;
-            }else if(matrix[mid][0] > target){
+            }else if(val > target){
                 high = mid - 1;
-            }else{
-                return true;
-            }
-        }
-
-        if(row == -1){
-            return false;
-        }else{
-            low = 0; high = matrix[row].size() - 1;
-        }
-
-        while(low <= high){
-            int mid = low + (high - low)/2;
-            if(matrix[row][mid] > target){
-                high = mid-1;
-            }else if(matrix[row][mid] < target){
-                low = mid+1;
             }else return true;
         }
 
